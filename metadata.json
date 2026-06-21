@@ -1,0 +1,6 @@
+{
+  "name": "EduTrack",
+  "description": "Faculty-facing student academic performance tracking and visualization dashboard with pre-loaded academic data.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
